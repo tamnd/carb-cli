@@ -1,0 +1,10 @@
+title       = "carb"
+baseURL     = "https://carb-cli.tamnd.com/"
+description = "A command line for carb."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/carb-cli"
